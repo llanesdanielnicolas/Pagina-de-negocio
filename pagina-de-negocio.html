@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurante "La buena comida"</title>
+    <link rel="shorcut icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="pagina-de-negocio.css">
+</head>
+<body class="grid">
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>Restaurante "La buena comida"</h1>
+    </header>
+    <nav>
+        <ul class="list">
+            <li><a href="#">Inicio</a></li> <!--Enlace interno-->
+            <li><a href="#menu">Menú</a></li> <!--Enlace interno-->
+            <li><a href="about-us.html">Sobre nosotros</a></li> <!-- Enlace relativo -->
+            <li><a href="https://www.google.com" target="_blank">Reservas</a></li> <!--Enlace absoluto-->
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <main class="main">
+        <!-- CONTENIDO -->
+        <section>
+            <!-- ARTICLE 1 -->
+            <article id="menu">
+                <h2>Nuestro Menú</h2>
+                <p>Disfruta de los mejores sabores:</p>
+
+                <img src="images/istockphoto-2173558258-1024x1024.jpg" alt="Plato de comida">
+
+                <h3>Opciones:</h3>
+                <ul class="carta-menu">
+                    <li><span class="bold">Comidas</span>
+                        <ul>
+                            <li>Hamburguesa</li>
+                            <li>Pizza</li>
+                            <li>Lomitos</li>
+                            <li>Empanadas</li>
+                        </ul>
+                    </li>
+                    <li><span class="bold">Bebidas</span>
+                        <ul>
+                            <li>Gaseosa</li>
+                            <li>Jugo</li>
+                            <li>Agua</li>
+                            <li>Cerveza</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <p>Ver más en 
+                    <a href="https://www.google.com" target="_blank">
+                        reseñas online
+                    </a>
+                </p>
+            </article>
+
+            <!-- ARTICLE 2 -->
+            <article class="horarios">
+                <h2>Horarios de Atención</h2>
+                <p>Te esperamos en los siguientes horarios:</p>
+
+                <table class="horarios-grilla">
+                    <thead>
+                        <tr>
+                            <td>Día</td>
+                            <td>Horario</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lunes a Viernes</td>
+                            <td>12:00 - 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Sábado</td>
+                            <td>13:00 - 01:00</td>
+                        </tr>
+                        <tr>
+                            <td>Domingo</td>
+                            <td>13:00 - 22:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+        </section>
+        <!-- ASIDE -->
+        <aside class="aside">
+            <h3>Promociones</h3>
+            <ul>
+                <li><a href="#">2x1 en hamburguesas</a></li>
+                <li><a href="#">Descuento en bebidas</a></li>
+            </ul>
+        </aside>
+    </main>
+   
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Dirección: Río Negro 5725 - 2026</p>
+    </footer>
+
+</body>
+</html>
